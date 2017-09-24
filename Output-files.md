@@ -1,4 +1,8 @@
+# Test
 
+```
+python ~/code/imrep-10x/barcode.py barcodes/03T3.txt R2/03T3_S48_L001_R2_001.fastq cdr3_per_read/full_cdr3_03T3_S48_L001_R1_001.fastq.txt test
+```
 
 # Fields
 
