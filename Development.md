@@ -9,7 +9,8 @@
 - obtained by this command 
 
 ```
-awk -F "," '{print $2"-"$4}' testNew_raw_barcode.txt | sort | awk -F "-" '{print $1}' | sort | uniq -c ```
+awk -F "," '{print $2"-"$4}' testNew_raw_barcode.txt | sort | awk -F "-" '{print $1}' | sort | uniq -c 
+grep TGACTTTGGACGGA testNew_raw_barcode_merge.txt
 ```
 
 ```
