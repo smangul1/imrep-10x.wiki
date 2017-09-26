@@ -10,6 +10,7 @@
 
 ```
 awk -F "," '{print $2"-"$4}' testNew_raw_barcode.txt | sort | awk -F "-" '{print $1}' | sort | uniq -c ```
+```
 
 ```
 TRB,TGACTTTGGACGGA,M02564:19:000000000-G15E1:1:2102:12346:2088,CASSPYGNTIYF,3
