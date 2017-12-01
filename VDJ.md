@@ -9,3 +9,6 @@ Now i connect the perRead files and add V and J
 ```
 while read line; do python ~/collab/code/imrep-10x/merge.py ../final/${line}_perRead.csv ${line}.vdj ${line}.imrep.csv;done<samples.txt 
 ```
+
+results are here
+/u/home/s/serghei/scratch_flash/10x_bladder/vdj
