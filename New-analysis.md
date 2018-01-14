@@ -1,3 +1,10 @@
+# Second step per barcode 
+
+```
+python ~/collab/code/imrep-10x/imrep-10x_step2.py 0501CD8R_raw_barcode.txt test
+```
+
+
 
 # Group by barcodes
 
