@@ -2,7 +2,7 @@
 # Group by barcodes
 
 ```
-while read line;do python ~/collab/code/imrep-10x/barcode.py barcodes/${line}.txt data/${line}*R2* imrep.full/full_cdr3_${line}* test;done<../samples.txt 
+while read line;do python ~/collab/code/imrep-10x/barcode.py ../barcodes/${line}.txt ../data/${line}*R2* ../imrep.full/full_cdr3_${line}* test;done<../samples.txt 
 ```
 
 ## Problem 
