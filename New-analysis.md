@@ -19,5 +19,5 @@ while read line;do python ~/collab/code/imrep-10x/barcode.py ../barcodes/${line}
 
 # ImReP
 ```
-while read line;do echo "python ~/collab/code/imrep/imrep.py --extendedOutput --fastq ../data/${line}.fastq.gz --noOverlapStep -c TRA,TRB ${line}.cdr3">run.${line}.sh;done<../sample.txt
+while read line;do echo "python ~/collab/code/imrep/imrep.py --extendedOutput --fastq ../R1/${line}.fastq.gz --noOverlapStep -c TRA,TRB ${line}.cdr3">run.${line}.sh;done<../sample.txt
 ```
