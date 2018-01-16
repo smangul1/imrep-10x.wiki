@@ -1,2 +1,2 @@
 * [Main](https://github.com/smangul1/imrep-10x/wiki)
-* [ImReP.10x output](https://github.com/mandricigor/imrep/wiki/Quick-Start)
+* [ImReP.10x output](https://github.com/smangul1/imrep-10x/wiki/ImReP.10x-Output)
